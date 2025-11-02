@@ -1,0 +1,124 @@
+  /* Fundo da página */
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #2563eb, #60a5fa);
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0;
+    }
+
+    /* Container principal */
+    nav {
+      background: #fff;
+      padding: 30px 25px;
+      width: 380px;
+      border-radius: 16px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+      animation: fadeIn 1s ease;
+    }
+
+    /* Animação de entrada */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Cabeçalhos */
+    h1 {
+      text-align: center;
+      color: #2563eb;
+      font-size: 1.6rem;
+      margin-bottom: 8px;
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 1rem;
+      font-weight: 500;
+      color: #555;
+      margin-bottom: 20px;
+    }
+
+    /* Labels e inputs */
+    label {
+      display: block;
+      font-weight: 600;
+      color: #333;
+      margin-top: 15px;
+    }
+
+    input {
+      width: 100%;
+      padding: 10px;
+      margin-top: 6px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      transition: 0.3s;
+    }
+
+    input:focus {
+      border-color: #2563eb;
+      box-shadow: 0 0 5px rgba(37, 99, 235, 0.4);
+      outline: none;
+    }
+
+    /* Botão */
+    button {
+      width: 100%;
+      margin-top: 22px;
+      padding: 12px;
+      background: #2563eb;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    button:hover {
+      background: #1e40af;
+    }
+
+    /* Texto de aviso */
+    p {
+      text-align: center;
+      font-size: 0.85rem;
+      color: #777;
+      margin-top: 15px;
+    }
+
+    @media (max-width: 420px) {
+      nav {
+        width: 90%;
+        padding: 25px;
+      }
+    }
+    nav {
+  width: 90%;
+  max-width: 400px;
+  margin: auto;
+}
+@media (max-width: 480px) {
+  body {
+    padding: 20px;
+  }
+
+  nav {
+    padding: 20px;
+    width: 100%;
+    box-shadow: none;
+  }
+
+  h1 {
+    font-size: 1.2rem;
+  }
+
+  input, button {
+    font-size: 1rem;
+  }
+}
